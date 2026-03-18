@@ -1,0 +1,697 @@
+Conversation opened. 2 messages. 1 message unread.
+
+Skip to content
+Using Gmail with screen readers
+End now Vacation Settings
+Enable desktop notifications for Gmail.
+   OK  No thanks
+1 of 22
+code
+Inbox
+
+Rotabale Bolavucu
+Attachments
+Wed, Mar 18, 3:03 PM (17 hours ago)
+to me
+
+
+
+ One attachment
+  •  Scanned by Gmail
+
+FILIPE Yalikanacea <yalikanaceafilipe@gmail.com>
+Wed, Mar 18, 3:04 PM (17 hours ago)
+to r.bolavucu7253
+
+
+
+
+--
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official website for [Restaurant Name], offering fast and efficient service, delicious burgers, and meals.">
+    <title>Golden Crisp - Fast Food Restaurant</title>
+    
+    <!-- Google Fonts for Attractive Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CSS Variables for Theme Colors --- */
+        :root {
+            --primary-blue: #0a1128; /* Deep Navy Blue */
+            --secondary-blue: #1d3557; /* Lighter Blue */
+            --accent-gold: #ffd700; /* Bright Gold */
+            --accent-gold-dark: #e6c200;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --bg-light: #f4f4f4;
+        }
+
+        /* --- Global Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-blue);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Buttons --- */
+        .btn {
+            display: inline-block;
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+            padding: 12px 30px;
+            font-weight: 600;
+            border-radius: 30px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border: 2px solid var(--accent-gold);
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--accent-gold);
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background: var(--primary-blue);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            font-weight: 300;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Nav Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--accent-gold);
+            margin: 2px 0;
+        }
+
+        /* --- Hero Section with Image Background --- */
+        #hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            color: var(--text-light);
+            
+            /* Background Image Properties */
+            background-image: url('https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Overlay to make text readable on image */
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 17, 40, 0.7); /* Dark Blue Overlay */
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent-gold);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-gold);
+            margin: 10px auto 0;
+        }
+
+        /* --- About Us Section --- */
+        #about {
+            background: var(--text-light);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 5px solid var(--accent-gold);
+        }
+
+        /* --- Services Section --- */
+        #services {
+            background: var(--secondary-blue);
+            color: var(--text-light);
+        }
+
+        #services .section-title h2 {
+            color: var(--text-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+            border: 1px solid rgba(255,215,0, 0.2);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        /* --- Experience Section --- */
+        #experience {
+            background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80') no-repeat center center/cover;
+            position: relative;
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        #experience::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(10, 17, 40, 0.85);
+        }
+
+        .exp-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .exp-content h2 {
+            color: var(--text-light);
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        /* --- Gallery Section --- */
+        #gallery {
+            background: var(--bg-light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            height: 200px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* --- Contact & Location Section --- */
+        #contact {
+            background: var(--primary-blue);
+            color: var(--text-light);
+        }
+
+        #contact .section-title h2 {
+            color: var(--text-light);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .contact-details li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .contact-details i {
+            color: var(--accent-gold);
+            width: 20px;
+            text-align: center;
+        }
+
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--text-light);
+            border-radius: 5px;
+        }
+
+        .contact-form input::placeholder {
+            color: #ccc;
+        }
+
+        .contact-form .btn {
+            width: 100%;
+            cursor: pointer;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #050a14;
+            color: #888;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsive Design (Compatibility) --- */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                top: 70px;
+                left: 0;
+                background: var(--primary-blue);
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                gap: 0;
+                overflow: hidden;
+                max-height: 0; /* Hidden by default */
+                transition: max-height 0.5s ease-in-out;
+            }
+
+            .nav-links.active {
+                max-height: 300px; /* Show on toggle */
+            }
+
+            .nav-links li {
+                padding: 15px 0;
+                width: 100%;
+                text-align: center;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .about-content, .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            #about .about-img {
+                order: -1; /* Image first on mobile */
+            }
+            
+            /* Disable fixed background on mobile for better performance */
+            #hero {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="container">
+            <div class="logo">Golden Crisp</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION WITH IMAGE BACKGROUND -->
+    <section id="hero">
+        
+        <div class="hero-content">
+            <h1>Taste the <span>Gold Standard</span></h1>
+            <p class="reveal font-script text-3xl text-[var(--gold)] mb-2">Experience fast and efficient service with the most delicious meals in town. Fresh ingredients, unforgettable taste.
+			</p>
+            <a href="#contact" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about">
+        <div class="container about-content">
+            <div class="about-text">
+                <div class="section-title" style="text-align: left;">
+                    <h2>About Us</h2>
+                </div>
+                <p>Welcome to <strong>Golden Crisp</strong>. Founded with a passion for quality and speed, we have been serving the community with pride. Our mission is simple: provide high-quality, delicious food with service that matches the pace of your life.</p>
+                <p>We believe in fresh ingredients, locally sourced whenever possible, and recipes that bring comfort and joy. From our signature burgers to our golden fries, every bite tells a story of dedication and flavor.</p>
+                <a href="#services" class="btn">Our Services</a>
+            </div>
+            <div class="about-img">
+                <!-- Image for About Section -->
+                <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Delicious burger close up">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p style="color: #ccc;">Fast, Efficient, and Tailored for You</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Dine-In</h3>
+                    <p>Enjoy a comfortable and modern atmosphere in our restaurant. Perfect for family dinners or quick lunch breaks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <h3>Takeaway</h3>
+                    <p>In a rush? Order online or at the counter and pick up your fresh meal in minutes with our express pickup.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Delivery</h3>
+                    <p>Craving our food at home? We offer fast delivery services to bring the restaurant experience to your doorstep.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-laptop"></i></div>
+                    <h3>Online Ordering</h3>
+                    <p>Our website allows you to customize your order and pay securely online for a seamless experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <div class="container exp-content">
+            <h2>The Golden Experience</h2>
+            <p>It's not just food; it's a feeling. We combine speed with quality to ensure every customer leaves satisfied. Our team is dedicated to making your meal perfect, every single time.</p>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Food Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <!-- Image 1 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Juicy Burger">
+                </div>
+                <!-- Image 2 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Coffee">
+                </div>
+                <!-- Image 3 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Fries">
+                </div>
+                <!-- Image 4 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Double Burger">
+                </div>
+                <!-- Image 5 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1534938665420-4193effeacc4?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Sandwich">
+                </div>
+                <!-- Image 6 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Pasta">
+                </div>
+                <!-- Image 7 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Drink">
+                </div>
+                <!-- Image 8 -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?ixlib=rb-4.0.3&auto=format&fit=crop&w=900&q=80" alt="Donuts">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & LOCATION -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-map-marker-alt"></i> <span>123 Fast Food Lane, Port Denarau, Nadi</span></li>
+                        <li><i class="fas fa-phone-alt"></i> <span>+1 (555) 123-4567</span></li>
+                        <li><i class="fas fa-envelope"></i> <span>order@goldencrisp.com</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Mon-Sat: 10:00 AM - 11:00 PM</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Sunday: 12:00 PM - 9:00 PM</span></li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 30px;">Find Us</h3>
+                    <div style="width: 100%; height: 200px; overflow: hidden; border-radius: 8px; border: 2px solid var(--accent-gold);">
+                        <!-- Embedded Map (Accessibility: Title added) -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878428698!3d40.74076794379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle!5e0!3m2!1sen!2sus!4v1623456789012!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="Restaurant Location Map">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 style="color: var(--accent-gold); margin-bottom: 20px; font-family: 'Poppins', sans-serif;">Send us a Message</h3>
+                    <form action="#" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name">
+                        <input type="email" name="email" placeholder="Your Email" required aria-label="Your Email">
+                        <input type="text" name="subject" placeholder="Subject" aria-label="Subject">
+                        <textarea name="message" rows="5" placeholder="Your Message" required aria-label="Your Message"></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Golden Crisp Fast Food. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT for Mobile Menu -->
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close menu when a link is clicked (Usability)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navLinks = document.getElementById('navLinks');
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+index.html
+Displaying index.html.
